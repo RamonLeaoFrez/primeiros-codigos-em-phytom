@@ -1,0 +1,5 @@
+pesos = int(input("What do you have left in pesos? "))
+soles = int(input("What do you have left in soles? "))
+reais = int(input("What do you have left in reais? "))
+dolares = (pesos / 4044) + (soles / 3.54) + (reais / 5.43)
+print(f"Você tem {dolares:.2f} dólares")
